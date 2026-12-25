@@ -4,8 +4,6 @@ An AI-powered personalized career guidance and learning platform designed to hel
 
 🌐 **Live Demo:** https://ai-career-mentor-omega.vercel.app/
 
-🖥️ **Backend API:** https://ai-career-mentor-backend.onrender.com/
-
 📂 **GitHub Repository:** https://github.com/PavanKumar-393/AI_Career_Mentor
 
 ---
